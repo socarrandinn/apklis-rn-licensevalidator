@@ -1,0 +1,44 @@
+{
+  "name": "apklis-rn-licensevalidator",
+  "version": "1.0.0",
+  "description": "TypeScript library for Apklis license validation in React Native / Expo",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.package.json",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "apklis",
+    "license",
+    "validator",
+    "cuba",
+    "expo",
+    "react-native"
+  ],
+  "author": "socarrandin",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/socarrandinn/apklis-rn-licensevalidator.git"
+  },
+  "peerDependencies": {
+    "expo": "*",
+    "react": "*",
+    "react-native": "*"
+  },
+  "dependencies": {
+    "eventemitter3": "^5.0.1",
+    "react-native-qrcode-svg": "^6.3.12",
+    "react-native-svg": "^15.11.2",
+    "crypto-js": "^4.2.0",
+    "expo-crypto": "*"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@types/react": "^18.3.0",
+    "@types/crypto-js": "^4.2.2",
+    "@types/eventemitter3": "^5.0.1",
+    "typescript": "^5.3.0"
+  }
+}
